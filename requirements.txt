@@ -1,5 +1,26 @@
-pandas
-scikit-learn
-joblib
-ta-lib
-numpy
+# PocketOption ML Trading Bot - Dependencies
+# Core dependencies
+pandas>=1.3.0
+numpy>=1.21.0
+scikit-learn>=0.24.0
+joblib>=1.0.0
+python-dotenv>=0.19.0
+requests>=2.26.0
+
+# TA-Lib for technical indicators
+# Linux: sudo apt-get install python3-ta-lib
+# Windows: pip install TA-Lib
+TA-Lib>=0.4.0
+
+# PocketOption API (install separately)
+# pip install git+https://github.com/freeinc24/BinaryOptionsToolsV2.git
+# BinaryOptionsToolsV2>=1.0.0
+
+# Optional: For better async support
+# asyncio-throttle>=1.0.2
+
+# Optional: For progress bars
+# tqdm>=4.62.0
+
+# Optional: For better logging
+# colorlog>=6.6.0
